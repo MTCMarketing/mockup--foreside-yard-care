@@ -1,0 +1,12 @@
+{
+  "name": "Foreside Yard Care",
+  "short_name": "Foreside",
+  "description": "Lawn, leaf and tree care in Freeport, Maine.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#1b3d2c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
